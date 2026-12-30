@@ -1,0 +1,13 @@
+MONTH,MONTH_NAME,AVG_HIGH,AVG_LOW,HIGHEST_TEMP,LOWEST_TEMP
+1,January,25.3,4.1,54,-22
+2,February,28.3,5.3,56,-28
+3,March,50.0,24.1,78,1
+4,April,56.7,28.8,76,8
+5,May,69.3,41.8,86,29
+6,June,79.1,56.9,95,35
+7,July,84.8,61.0,94,48
+8,August,80.0,54.4,92,39
+9,September,76.9,49.8,88,33
+10,October,63.5,38.0,88,23
+11,November,46.4,24.8,69,13
+12,December,28.1,7.8,46,-14

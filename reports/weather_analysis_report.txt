@@ -1,0 +1,48 @@
+
+WISCONSIN WEATHER EXPLORER
+Black River Falls, Wisconsin
+Annual Weather Analysis: 2025
+
+----------------------------------------
+
+DATASET OVERVIEW
+
+Total daily records: 365
+Date range: 2025-01-01 to 2025-12-31
+
+TEMPERATURE SUMMARY
+
+Average daily high: 57.5°F
+Average daily low: 33.2°F
+
+Highest recorded temperature: 95°F
+Lowest recorded temperature: -28°F
+
+MONTHLY FINDINGS
+
+Warmest month by average high:
+July (84.8°F)
+
+Coldest month by average high:
+January (25.3°F)
+
+Highest monthly temperature:
+June (95°F)
+
+Lowest monthly temperature:
+February (-28°F)
+
+DATA LIMITATIONS
+
+Precipitation and snowfall measurements were unavailable
+for this station during the selected reporting period.
+
+These variables were excluded from the analysis rather
+than treating missing measurements as zero.
+
+----------------------------------------
+
+Data source:
+NOAA Global Historical Climatology Network - Daily (GHCN-Daily)
+
+Analysis created using Python, Pandas, and Matplotlib.
